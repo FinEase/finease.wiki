@@ -13,7 +13,7 @@ It will serve the following desired purposes.
 
 ## People behind the application development
  The application development team consists of four people who bring expertise in different domains of application development, project management and agile process development understanding.
-### Lakshmi Priya Krishna
+### Lakshmi Priya Bairedddipalli Krishna
 Ms. Lakshmi is a master's level student of Digital Engineering. She holds four years of work experience in the Information Technology field. She brings expertise in Python and Java programming languages. She is highly proficient in Functional Analysis of ERP systems.
 ### Kamran Akhtar
 Kamran is currently studying Master in Business Analytics. He has work experience in the e-commerce industry. Kamran is highly interested in Financial Technologies and Computational Finance.  He holds expertise in the fields of Project Management, Business Analysis, and Integrated Management Systems. 
