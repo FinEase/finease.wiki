@@ -34,7 +34,7 @@ The application development project will follow a structured approach as mention
 
 
 As Henry Ford said; 
- _**" As everyone is moving forward together, then success takes care of itself "**_
+ _**" If everyone is moving forward together, then success takes care of itself "**_
 
 We all as a team are motivated to bring our capabilities together and synergize our efforts to reach the ultimate goal of helping our application users and providing them peace of mind, and real financial peace of mind. 
 
