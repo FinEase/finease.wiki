@@ -62,7 +62,8 @@ As we go forward to make a complete application we have decided to integrate all
 
 **WORKFLOW OF THE APPLICATION**
 
-![combine_images](https://user-images.githubusercontent.com/105789154/169740906-f0511e8a-afec-48ad-a593-b06740d61841.jpg)
+![combine_images (6)](https://user-images.githubusercontent.com/104212903/169879892-fa336b8c-43aa-4e33-b4ba-e0e2a32c4f4d.jpg)
+
 
 This is the blog post created by our team FinEase for a basic prototype presentation.
 
