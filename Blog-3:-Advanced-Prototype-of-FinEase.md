@@ -4,3 +4,5 @@ The first blog post of our team represented the overall topic selection and team
 Furthermore, an overview of the application was explained with the help of use case diagrams, Class diagrams, and activity diagrams. In addition, a complete workflow of application performance was presented in the form of application screenshots with all the essential features working perfectly.  
 
 After the completion of a basic version of our application and also receiving the feedback, we are emphasizing improving the basic version of the application and also implementing the other listed features such as nice to have. 
+
+## Feedback and Required Changes
