@@ -34,4 +34,12 @@ The recurring transaction offers users the easiness to select the most frequent 
 
 ![RecurringTransaction](https://user-images.githubusercontent.com/101228719/173239481-ad6a36f4-cb6c-4e19-822a-ecef3c3b28de.PNG)
 
+### Help Menu
+
+A help menu is widely considered the backbone of any application as it helps the user to connect in case of any difficulties and also user can provide feedback for any difficulties. We carefully devised a few frequently asked questions and the best possible generic answer for every type of user. For example, how to add an expense, how to review the expense etc. For now we have also provided our email address where customers can contact us incase their problem is not resolved even after consulting the FAQs. 
+
+
+![HelpMenu](https://user-images.githubusercontent.com/101228719/173239789-dd30d618-c371-41c4-bde0-248f5a247ff2.PNG)
+
+
  
