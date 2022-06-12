@@ -7,8 +7,19 @@ After the completion of a basic version of our application and also receiving th
 
 ## Feedback and Required Changes
 
-As suggested, a few user interface changes were made such as a convenient way to enter the amount for every purchase made
+As suggested, a few user interface changes were made such as a convenient way to enter the amount for every purchase made.
+
 ![AddSpending](https://user-images.githubusercontent.com/101228719/173224650-8da7167b-5e07-4356-96c6-77ce2d2830a2.PNG) ![CurrencySelection](https://user-images.githubusercontent.com/101228719/173224703-5e8480d5-2f94-4f1f-8cd7-acb3846c45bc.PNG)
+
+## Addition of New Functionalities
+We identified various new features and functionalities as additional features to be implemented in the application. The important features are listed below and explained in complete detail respectively.
+* Analytics Function
+* Currency Selection
+* Recurring Transactions
+* Help Menu
+
+
+
 
 
  
