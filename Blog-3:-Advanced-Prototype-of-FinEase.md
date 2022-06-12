@@ -42,4 +42,24 @@ A help menu is widely considered the backbone of any application as it helps the
 ![HelpMenu](https://user-images.githubusercontent.com/101228719/173239789-dd30d618-c371-41c4-bde0-248f5a247ff2.PNG)
 
 
- 
+## Future Enhancement 
+
+As our application is under development process and we are planning to include many different prime features and also improve the existing features.The following are few features will be included in the application in upcoming days.
+
+###  User Sign-Out Functionality
+The sign-out functionality is yet to be included in the  FinEase application. Along with sign-out function, the user will also be given an option to permanently delete the account or temporary inactivity period where the old data of the user will remain in our database and the user will be access the date after recovery of the inactivity period.  
+
+### Currency Conversion
+A currency conversion tool will be added to the application. This tool will be attached with a google currency converter and will fetch the real-time conversion rate online. 
+
+### Computing average (per day, per month)
+
+This feature will help the user to control the expenses as it will give a holistic view of average spending or daily and monthly time frames for various expense groups. This is a particularly important feature for the specific target group of users who are more concerned about the expenses in a certain category for example leisure and travel. 
+
+### Expense Thresholding
+The expense threshold option will set a limit for a specific type of expenditure. This will help the user to set the predefined limits allocated to different types of costs within the given budget range.
+
+Alongside these features, our team is also working to improve the design and performance of the application. With every sprint, we are getting closer to the completion of our project. 
+
+This blogpost is written by Team FinEase.
+
