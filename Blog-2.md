@@ -50,7 +50,7 @@ The explanations of the class diagram attached above are given in the below-atta
  
 **ACTIVITY DIAGRAM**
 
-
+![](https://user-images.githubusercontent.com/104211966/173225330-2f04d3a0-01f0-4673-a460-28389ca53e5d.png)
 
 The activity diagram depicts the behavior of the system. This diagram explains the flow and working of the application. On the login page, the user has to enter the login credentials if he/she is already a user or if they need to register by providing the required details. If a user who is already a  member tries to log in, the details which are stored in the Firebase(Real-time database) which we are using for the app, will be retrieved and login will be made successfully. If not a user they can signup by providing the details, which will be added to Firebase. After successful login, on the main activity page, the user will be able to perform three tasks.
 
