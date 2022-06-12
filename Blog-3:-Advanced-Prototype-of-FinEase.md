@@ -28,4 +28,10 @@ Currency selection is another important feature of FinEase app that gives users 
  
 ![CurrencySelection](https://user-images.githubusercontent.com/101228719/173239148-9c5cec68-68c9-49d9-bde2-ab00cd9863e7.PNG)
 
+### Recurring Transactions
+The recurring transaction offers users the easiness to select the most frequent transactions without adding each transaction every time. For example, the expense category is House and if the user selects the recurring transaction option the application will automatically select the rent and the already specified amount.
+
+
+![RecurringTransaction](https://user-images.githubusercontent.com/101228719/173239481-ad6a36f4-cb6c-4e19-822a-ecef3c3b28de.PNG)
+
  
