@@ -6,3 +6,6 @@ Furthermore, an overview of the application was explained with the help of use c
 After the completion of a basic version of our application and also receiving the feedback, we are emphasizing improving the basic version of the application and also implementing the other listed features such as nice to have. 
 
 ## Feedback and Required Changes
+
+As suggested, few user interface changes were made such as a convenient way to enter the amount for every purchase made![](C:\Users\Kamran\Desktop\New folder).
+ 
