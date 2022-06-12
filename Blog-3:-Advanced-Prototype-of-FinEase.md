@@ -1,3 +1,3 @@
 # Review
 
-The first blog post of our team represented the overall topic selection and team selection for the project FinEase(A budget tracking app for everyone). The second blog post explained the customer requirements and intergration of specific requirements into the application. 
+The first blog post of our team represented the overall topic selection and team selection for the project FinEase(A budget tracking app for everyone). The second blog post explained the customer requirements and integration of those specific requirements into the application. Customer requirements were categorized into different sections such as Essentials, Nice to have, and additional features. All the essential requirements such as Login Module, Budget Planning, and Filters were implemented in the basic version of FinEase.  
