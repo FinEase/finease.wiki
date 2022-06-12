@@ -1,4 +1,4 @@
-#Review
+# Review
 
 The first blog post of our team represented the overall topic selection and team selection for the project FinEase(A budget tracking app for everyone). The second blog post explained the customer requirements and integration of those specific requirements into the application. Customer requirements were categorized into different sections such as Essentials, Nice to have, and additional features. All the essential requirements such as Login Module, Budget Planning, and Filters were implemented in the basic version of FinEase. Through continued analysis of our application development process, we figured out various already held wrong assumptions by interacting with customers and tried to redevelop the app accordingly. We also explained the user stories in form of four prime epics and explained every epic in detail. 
 Furthermore, an overview of the application was explained with the help of use case diagrams, Class diagrams, and activity diagrams. In addition, a complete workflow of application performance was presented in the form of application screenshots with all the essential features working perfectly.  
@@ -18,8 +18,9 @@ We identified various new features and functionalities as additional features to
 * Recurring Transactions
 * Help Menu
 
+### Analytics Function
+This new feature gives a detailed overview of the spending in predefined general categories in the FinEase app. The general categories include Food, House, Transport, Health, etc. This analytics is based on monthly spending which is also shown at the top of the analytics page. For example in the below-mentioned image, It is clear that 80.0% is the house rent and 8.7% is food expenses so far. 
 
-
-
+![Analytics](https://user-images.githubusercontent.com/101228719/173238836-eb6bedd9-a22c-41d2-b37b-3a6f184dcc01.PNG)
 
  
