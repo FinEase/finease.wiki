@@ -23,4 +23,9 @@ This new feature gives a detailed overview of the spending in predefined general
 
 ![Analytics](https://user-images.githubusercontent.com/101228719/173238836-eb6bedd9-a22c-41d2-b37b-3a6f184dcc01.PNG)
 
+### Currency Selection
+Currency selection is another important feature of FinEase app that gives users the flexibility to choose the original currency in which the user made the transaction. This feature helps the user to select the item, mode of payment, date, and recurring transaction option.
+ 
+![CurrencySelection](https://user-images.githubusercontent.com/101228719/173239148-9c5cec68-68c9-49d9-bde2-ab00cd9863e7.PNG)
+
  
