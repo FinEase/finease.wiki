@@ -1,4 +1,4 @@
-**OVERVIEW**
+# **OVERVIEW**
 
 After the selection of our team topic and presenting the outline of our project in our first milestone presentation now we are heading towards the next stages of our application development. In this phase, we will showcase how we understood the requirements of the customer, how we integrated those requirements into our application, and the issues we faced in the process.
 
