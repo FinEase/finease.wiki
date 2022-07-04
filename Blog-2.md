@@ -2,13 +2,13 @@
 
 After the selection of our team topic and presenting the outline of our project in our first milestone presentation now we are heading towards the next stages of our application development. In this phase, we will showcase how we understood the requirements of the customer, how we integrated those requirements into our application, and the issues we faced in the process.
 
-**REQUIREMENTS**
+## **REQUIREMENTS**
 
 The main requirement of our customer is to track money by keeping a note of his spending and to achieve that task he categorized his requirements into three parts Essential, Necessary and Nice to have. And he assigned the tasks to be done to every category clearly.
 
 ![Requirements-Analysis-Ppt-1](https://user-images.githubusercontent.com/105789154/169482662-44079fdf-fa7c-46bd-9d64-3140997f7f2f.jpg)
 
-**REQUIREMENT ANALYSIS**
+### **REQUIREMENT ANALYSIS**
 
 After getting in touch with the customer we clearly understood that the essential requirements would be the sine qua non for the application building and we as a team decided to integrate all these essentials into our application in the first stage and the necessary and nice to have features makes the application more dynamic and flexible. We gave it a thought and decided to add these features to the application in the later stages to make the customer happier.
 
@@ -21,7 +21,7 @@ The features that we implemented for basic prototype phase are:
 
 After going through all the specifications the customer has mentioned we started developing our application. Even though we had many wrong assumptions and less clarity at the start we found a way to make more requirements from those wrongly guessed assumptions after meeting up with the customer, and intra-team discussions.
 
-**WRONG ASSUMPTIONS**
+#### **WRONG ASSUMPTIONS**
 
 After we analyzed the requirements we got from our customer we misunderstood or did not understand some of the specifications and to get clarity on that we as a team engaged with the customer and got to know that one more feature can be added to our application. One example of that would be the recurring transactions feature which is there in the necessary list and we were not able to understand where to integrate this feature in our application, after getting confirmation from the customer we figured it out and now it has become one of the prime features of the app.
 
@@ -29,18 +29,18 @@ As we are done with analyzing and correcting wrong assumptions, we started our j
 
 ![User Stories](https://user-images.githubusercontent.com/105789154/169679437-f2a73615-cd12-4723-bd94-6a6eb21d6eda.jpg)
 
-**SYSTEM DESIGN**
+##### **SYSTEM DESIGN**
 
 In this section, the overview of the application is explained with the help of Use Case Diagrams, Class Diagrams, and Activity Diagrams.
 
-**USE CASE DIAGRAM**
+###### **USE CASE DIAGRAM**
  
 ![UseCaseDiagram](https://user-images.githubusercontent.com/104212903/169895520-7c42fe37-ee33-4176-9dca-34c4c9cc5684.jpg)
 
 
 This use case diagram depicts the possible high-level interactions of the user with the system with which the stakeholders can clearly understand how the system is designed. On the "Login Page" user can log in or signup if he/she is already a user or new user respectively. The "My Budget" user can add a budget by selecting a category of spending and entering an amount. In the "Add spending" field user will be able to create an expense entry by selecting a category, mode of payment, and the date and adding the amount and a note regarding that spending. In the "View Expense" field the user can view all the expenses he/she added depending on the criteria they want.
 
-**CLASS DIAGRAM**
+####### **CLASS DIAGRAM**
 
 ![](https://github.com/LakshmipriyaBaireddipalli/ISEE/blob/main/Class%20Diagram.svg)
 
@@ -48,7 +48,7 @@ The explanations of the class diagram attached above are given in the below-atta
 
 ![combine_images (5)](https://user-images.githubusercontent.com/105789154/169787617-2c052b73-6f76-41ba-93f3-8d0cd8b058e9.jpg)
  
-**ACTIVITY DIAGRAM**
+######## **ACTIVITY DIAGRAM**
 
 ![](https://user-images.githubusercontent.com/104212450/173225674-020c0c70-37c9-429e-ba45-7b17cafe9e98.png)
 
@@ -61,7 +61,7 @@ In the "View Expense" functionality the user can filter the expenses added based
 
 As we go forward to make a complete application we have decided to integrate all the requirements provided by the customer.
 
-**WORKFLOW OF THE APPLICATION**
+######### **WORKFLOW OF THE APPLICATION**
 
 ![combine_images (6)](https://user-images.githubusercontent.com/104212903/169879892-fa336b8c-43aa-4e33-b4ba-e0e2a32c4f4d.jpg)
 
