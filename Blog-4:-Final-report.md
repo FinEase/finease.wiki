@@ -46,7 +46,7 @@ A help menu is widely considered the backbone of any application as it helps the
 
 ![combine_images (3)](https://user-images.githubusercontent.com/104212903/177178943-835d92c3-beee-40d0-a64f-d720e49b5ed6.jpg)
 
-Thank you for reading our BlogPost
+Thank you for reading our BlogPost,
 Finease Team.
 
 
